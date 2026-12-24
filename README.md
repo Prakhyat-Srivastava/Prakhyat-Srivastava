@@ -126,12 +126,12 @@ Co-author of *[Optimized Machine Learning framework for Sentiment Analysis for A
 <!-- RECENT-PROJECTS:START -->
 **Recently updated repositories**
 
+- **[phosphor\-putty](https://github.com/Prakhyat-Srivastava/phosphor-putty)** · pushed 2026-12-23
+  Compact Windows theme studio for PuTTY and EVE\-NG with 12 palettes, live colours, focus opacity and reversible settings\.
 - **[Pavan](https://github.com/Prakhyat-Srivastava/Pavan)** · pushed 2026-12-16
   Pavan — A 3D bicycle ride across 14 Indian cities, playable in your browser\.
 - **[kalam\-dawat\-puja](https://github.com/Prakhyat-Srivastava/kalam-dawat-puja)** · pushed 2026-11-10
   Explore the repository and its latest changes\.
-- **[gymos\-platform\-](https://github.com/Prakhyat-Srivastava/gymos-platform-)** · pushed 2026-09-20
-  Multi\-tenant gym\-management platform \(Next\.js, NestJS, PostgreSQL\) \- leads to billing to coaching to progress, in one system\. Public overview only\.
 <!-- RECENT-PROJECTS:END -->
 
 <a href="docs/activity.md"><img src="assets/stats.svg" width="420" alt="Public GitHub statistics: project repositories, stars, contributions, and active days. Open for current figures and definitions."></a>
